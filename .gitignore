@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+.env
+
+# Django
+*.sqlite3
+db.sqlite3
+local_settings.py
+staticfiles/
+media/
+
+# Uploads (user-submitted videos - do not commit)
+uploads/
+
+# Model Weights (large binary - distribute separately via Releases)
+models/*.pth
+models/*.pt
+models/*.bin
+models/*.ckpt
+
+# Environment & Secrets
+.env
+.env.*
+secrets.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Static result images (generated at runtime)
+detector/static/results/
+
+# Evaluation Metrics (experiment results & plots)
+Evaluation Metrics/
+
