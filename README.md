@@ -270,13 +270,7 @@ This project builds on several key papers and methods:
 ## 👤 Author
 
 **Adithya Anil**  
-AI/ML Engineer · [GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_PROFILE)
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
+AI/ML Engineer · [GitHub](https://github.com/aadi090204) · [LinkedIn](https://linkedin.com/in/adithya-anil-8a247a255)
 
 ---
 
